@@ -2,5 +2,4 @@
 #EXT-X-VERSION:3
 
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=5000000,RESOLUTION=1920x1080,QUALITY=fhd,FRAME-RATE=30,NAME="1080p FHD"
-#EXTVLCOPT:http-referrer=https://kurdmax.tv/
 https://stream.kurdmax.tv/app/kurdmax-sorani1/medialist_917977731947844006_hls.m3u8
